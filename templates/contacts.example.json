@@ -1,0 +1,33 @@
+{
+  "contacts": [
+    {
+      "name": "Avery Chen",
+      "cadence": "every 2 weeks",
+      "last_contact": "2026-07-24",
+      "importance": "high"
+    },
+    {
+      "name": "Jordan Pike",
+      "cadence": "every month",
+      "last_contact": "2026-01-15",
+      "importance": "high",
+      "context": "Introduced the platform team"
+    },
+    {
+      "name": "Sam Ortiz",
+      "cadence": "every month",
+      "last_contact": "2026-06-10",
+      "importance": "medium"
+    },
+    {
+      "name": "Riley Nash",
+      "cadence": "quarterly",
+      "importance": "low"
+    },
+    {
+      "name": "Casey Wu",
+      "last_contact": "2026-07-01",
+      "importance": "medium"
+    }
+  ]
+}

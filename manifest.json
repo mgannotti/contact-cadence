@@ -1,0 +1,33 @@
+{
+  "cloud_writes": false,
+  "description": "Track relationship rhythm with key contacts and flag the ones gone quiet.",
+  "distribution": "standalone",
+  "engine": "scripts/contact_cadence.py",
+  "entrypoint": "SKILL.md",
+  "exit_codes": {
+    "0": "pass",
+    "1": "review",
+    "2": "block",
+    "3": "evidence error"
+  },
+  "input": "A contact list (JSON) with intended cadence and last-contact dates.",
+  "name": "contact-cadence",
+  "network_required": false,
+  "outputs": [
+    "contact-cadence.json",
+    "contact-cadence.md",
+    "contact-cadence.html"
+  ],
+  "runtime": {
+    "python": ">=3.10",
+    "third_party_packages": []
+  },
+  "schemas": {
+    "output": "references/report-schema.json"
+  },
+  "sends_messages": false,
+  "source_pack": "scout-personalops-kit",
+  "template": "templates/contacts.example.json",
+  "tests": "tests/test_contact_cadence.py",
+  "version": "1.0.0"
+}
